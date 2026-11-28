@@ -1,6 +1,6 @@
 # Balansis — Official Website
 
-Cinematic, responsive Next.js website for Balansis (`https://balansis.pw`). The site introduces the company, capabilities and Tārkṣya (formerly Eagle Sentinel), its flagship sensor-event monitoring concept.
+Cinematic, responsive Next.js website for Balansis (`https://balansis.pw`). The site introduces the company, capabilities and Tārkṣya, its flagship sensor-event monitoring concept.
 
 ## Run locally
 
