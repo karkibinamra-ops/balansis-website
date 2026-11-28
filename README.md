@@ -1,6 +1,6 @@
 # Balansis — Official Website
 
-Cinematic, responsive Next.js website for Balansis (`https://balansis.pw`). The site introduces the company, capabilities and Eagle Sentinel flagship concept.
+Cinematic, responsive Next.js website for Balansis (`https://balansis.pw`). The site introduces the company, capabilities and Tārkṣya (formerly Eagle Sentinel), its flagship sensor-event monitoring concept.
 
 ## Run locally
 
@@ -20,7 +20,7 @@ Import this repository into Vercel, deploy with the Next.js preset, then add `ba
 
 ## Important project-status note
 
-Eagle Sentinel is presented as a concept/prototype-development project. Its proposed capabilities are not represented as independently validated or operational.
+Tārkṣya is presented as a concept/prototype-development project. Its proposed capabilities are not represented as independently validated or operational.
 
 ## Before launch
 
