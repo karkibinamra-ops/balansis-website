@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" role="img" aria-labelledby="title desc">
+<title id="title">Tārkṣya — तार्क्ष्य</title><desc id="desc">Flat heraldic Garuda-inspired eagle, Himalayan peaks and Nepalese Thangka-inspired ornament.</desc>
+<defs><style>.ink{stroke:#101d35;stroke-width:8;stroke-linejoin:round;stroke-linecap:round}.gold{fill:#e6ad32}.red{fill:#c92332}.blue{fill:#102c55}.ivory{fill:#f5edda}</style></defs>
+<path class="ink blue" d="M400 20 447 78 514 66 552 122 625 130 644 202 710 245 690 316 750 378 708 442 728 510 662 548 650 622 575 635 536 700 464 681 400 738 336 681 264 700 225 635 150 622 138 548 72 510 92 442 50 378 110 316 90 245 156 202 175 130 248 122 286 66 353 78Z"/>
+<path class="gold ink" d="M400 35 430 82 480 78 515 118 575 124 588 181 650 216 630 270 690 330 654 380 690 438 636 480 648 535 590 557 565 620 500 610 450 670 400 642 350 670 300 610 235 620 210 557 152 535 164 480 110 438 146 380 110 330 170 270 150 216 212 181 225 124 285 118 320 78 370 82Z"/>
+<path class="red ink" d="M400 74 430 117 400 157 370 117Z"/>
+<path class="ivory ink" d="M245 178 Q310 130 400 140 Q490 130 555 178 L520 228 Q400 198 280 228Z"/>
+<path class="blue ink" d="M178 250 Q290 170 400 190 Q510 170 622 250 L590 365 Q500 320 400 330 Q300 320 210 365Z"/>
+<path class="ivory ink" d="M245 265 315 218 355 265 400 205 445 265 485 218 555 265 520 312 480 295 445 330 400 300 355 330 320 295 280 312Z"/>
+<circle cx="400" cy="385" r="135" class="red ink"/><circle cx="400" cy="385" r="112" class="gold ink"/>
+<path class="red ink" d="M350 355 Q270 275 125 260 Q165 315 90 330 Q155 360 90 390 Q160 420 120 455 Q220 470 300 430Z"/>
+<path class="blue ink" d="M345 380 Q260 335 120 350 Q190 390 130 420 Q220 440 285 455Z"/>
+<path class="gold ink" d="M315 350 220 300 255 365 185 365 270 410 315 395Z"/>
+<path class="red ink" d="M450 355 Q530 275 675 260 Q635 315 710 330 Q645 360 710 390 Q640 420 680 455 Q580 470 500 430Z"/>
+<path class="blue ink" d="M455 380 Q540 335 680 350 Q610 390 670 420 Q580 440 515 455Z"/>
+<path class="gold ink" d="M485 350 580 300 545 365 615 365 530 410 485 395Z"/>
+<path class="ivory ink" d="M400 270 Q350 290 340 350 Q320 410 365 455 L400 505 435 455 Q480 410 460 350 Q450 290 400 270Z"/>
+<path class="ivory ink" d="M400 280 Q355 245 355 215 Q380 225 395 205 Q410 225 435 215 Q445 250 400 280Z"/>
+<path class="blue ink" d="M366 248 Q388 230 400 245 Q412 230 434 248 L420 266 380 266Z"/>
+<path class="gold ink" d="M432 265 492 285 440 307 420 292Z"/><circle cx="420" cy="265" r="7" fill="#101d35"/>
+<path class="gold ink" d="M365 460 340 520 375 510 400 548 425 510 460 520 435 460Z"/>
+<path class="gold ink" d="M355 505 Q335 530 320 548 L350 545 365 565 380 545 400 560 420 545 435 565 450 545 480 548 445 505Z"/>
+<path class="ivory ink" d="M145 470 Q100 440 85 475 Q65 510 110 520 Q80 555 125 570 Q155 575 165 550 Q195 560 210 530 Q225 495 190 485 Q175 460 145 470Z"/>
+<path class="ivory ink" d="M655 470 Q700 440 715 475 Q735 510 690 520 Q720 555 675 570 Q645 575 635 550 Q605 560 590 530 Q575 495 610 485 Q625 460 655 470Z"/>
+<path class="gold ink" d="M105 500 q28 -32 50 0 q-28 34 -50 0 M695 500 q-28 -32 -50 0 q28 34 50 0"/>
+<path class="gold ink" d="M170 555 Q400 600 630 555 L610 655 Q400 700 190 655Z"/>
+<path class="blue ink" d="M190 565 Q400 610 610 565 L592 635 Q400 675 208 635Z"/>
+<text x="400" y="620" text-anchor="middle" fill="#f5edda" font-family="Georgia,serif" font-size="54" font-weight="bold" letter-spacing="5">TĀRKṢYA</text>
+<path class="red ink" d="M260 653 Q400 680 540 653 L520 704 Q400 730 280 704Z"/>
+<text x="400" y="698" text-anchor="middle" fill="#f5edda" font-family="serif" font-size="32">तार्क्ष्य</text></svg>
